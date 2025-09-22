@@ -25,3 +25,6 @@ This project predicts house prices using Machine Learning (Random Forest) and pr
 ##  Results
 
 The model achieves good performance with RMSE and R² metrics, making it effective for predicting house prices.
+
+## License  
+This project is open-source and available under the MIT License.  
